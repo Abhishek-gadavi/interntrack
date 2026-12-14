@@ -242,7 +242,7 @@ Base URL: `http://localhost:5000/api`
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repository-url>
+git clone <https://github.com/Abhishek-gadavi/interntrack>
 cd interntrack
 ```
 
@@ -257,7 +257,7 @@ cp .env.example .env
 ```env
 PORT=5000
 NODE_ENV=development
-MONGO_URI=mongodb+srv://<username>:<password>@<cluster>.mongodb.net/interntrack?retryWrites=true&w=majority
+MONGO_URI=mongodb+srv://intertrack_user:Abhi@123@<cluster>.mongodb.net/interntrack?retryWrites=true&w=majority
 CLIENT_URL=http://localhost:5173
 ```
 
