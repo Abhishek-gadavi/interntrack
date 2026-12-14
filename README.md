@@ -367,41 +367,52 @@ Verified interactively on `http://localhost:5173` (backed by Express on `http://
 > **Note:** This section is structured to document actual interactions with the [Code0 VS Code extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0) performed during development. Replace the placeholders below with your actual Code0 prompts, suggestions, verifications, and outcomes.
 
 ### Activity 1: Project Architecture Planning
+### Activity 1: Project Architecture Planning
+
 - **Development Task:** Designing the MERN folder structure, API contract, and separation of concerns.
-- **Prompt Given to Code0:** `[Pending: Paste actual prompt given in Code0 VS Code extension]`
-- **Code0's Suggestions:** `[Pending: Summarize Code0's response and architectural recommendations]`
-- **What I Independently Verified:** `[Pending: Describe how you checked routes, folder layout, and requirements alignment]`
-- **Final Implementation Outcome:** `[Pending: Describe final implemented structure]`
+- **Prompt Given to Code0:**
+  "I am building a MERN stack Job and Internship Application Tracker. Suggest a clean and maintainable folder structure for the React frontend and Express backend. Separate routes, controllers, models, middleware, configuration, and reusable frontend components. Explain how the frontend communicates with backend APIs."
+- **Code0's Suggestions:** Code0 suggested separating frontend and backend responsibilities, organizing Express routes and controllers independently, creating Mongoose models for database operations, and maintaining reusable React components.
+- **What I Independently Verified:** I checked the generated folder structure, verified that frontend and backend responsibilities were separated, and confirmed that the architecture supported the required application features.
+- **Final Implementation Outcome:** Implemented a modular MERN project structure with separate client and server directories, reusable React components, Express routes, controllers, Mongoose models, and database configuration.
 
 ### Activity 2: React Component Development
-- **Development Task:** Building reusable dashboard, table, and modal form components with Tailwind CSS.
-- **Prompt Given to Code0:** `[Pending: Paste actual prompt given in Code0]`
-- **Code0's Suggestions:** `[Pending: Summarize Code0's component suggestions]`
-- **What I Independently Verified:** `[Pending: Describe UI responsiveness, validation checks, and browser testing]`
-- **Final Implementation Outcome:** `[Pending: Describe final React components]`
+
+- **Development Task:** Building reusable dashboard, application table, and modal form components using React and Tailwind CSS.
+- **Prompt Given to Code0:**
+  "Help me develop reusable React components for my InternTrack dashboard. Create a dashboard with application statistics, a reusable application table, status badges, and an application form. Use functional components, React hooks, Tailwind CSS, and proper form validation."
+- **Code0's Suggestions:** Code0 suggested breaking the interface into smaller reusable components, using useState to manage form data, useEffect for fetching application data, and reusable styling patterns with Tailwind CSS.
+- **What I Independently Verified:** I checked component rendering, form validation, responsiveness, button functionality, and whether application data was displayed correctly in the browser.
+- **Final Implementation Outcome:** Developed reusable React components for the dashboard, application management, forms, navigation, and application status display.
 
 ### Activity 3: Express REST API Implementation
-- **Development Task:** Implementing CRUD endpoints, query filtering/sorting, and centralized error middleware.
-- **Prompt Given to Code0:** `[Pending: Paste actual prompt given in Code0]`
-- **Code0's Suggestions:** `[Pending: Summarize Code0's Express controller/middleware suggestions]`
-- **What I Independently Verified:** `[Pending: Describe Postman / curl / Supertest verification]`
-- **Final Implementation Outcome:** `[Pending: Describe final REST API implementation]`
 
+- **Development Task:** Implementing CRUD endpoints, search, filtering, sorting, and centralized error handling.
+- **Prompt Given to Code0:**
+  "Help me implement REST APIs using Node.js and Express.js for my InternTrack application. Create endpoints to add, retrieve, update, and delete job applications. Implement search, filtering, sorting, input validation, and centralized error handling using controllers and routes."
+- **Code0's Suggestions:** Code0 suggested using Express routers to organize endpoints, controllers to handle business logic, appropriate HTTP methods and status codes, and centralized error-handling middleware.
+- **What I Independently Verified:** I tested API endpoints using Postman, checked response status codes, verified CRUD operations, and tested invalid input and application IDs.
+- **Final Implementation Outcome:** Implemented REST APIs for application creation, retrieval, updating, deletion, and dashboard statistics with structured request handling and error responses.
+  
 ### Activity 4: MongoDB Schema & Database Integration
-- **Development Task:** Defining the Mongoose `Application` schema, validations, and aggregation pipeline for `/api/applications/stats`.
-- **Prompt Given to Code0:** `[Pending: Paste actual prompt given in Code0]`
-- **Code0's Suggestions:** `[Pending: Summarize Code0's Mongoose schema/aggregation suggestions]`
-- **What I Independently Verified:** `[Pending: Describe schema validation tests and MongoDB Atlas connection checks]`
-- **Final Implementation Outcome:** `[Pending: Describe final schema and stats aggregation]`
+
+- **Development Task:** Defining the Mongoose Application schema, validations, and database integration.
+- **Prompt Given to Code0:**
+  "Help me create a Mongoose schema for my InternTrack application. Include company name, job role, location, employment type, salary, application date, status, recruiter details, interview date, and notes. Add appropriate validation and explain how to connect MongoDB Atlas with Express.js."
+- **Code0's Suggestions:** Code0 suggested defining a Mongoose model with required fields, enum validation for application statuses, timestamps, and a separate database configuration file for connecting MongoDB Atlas.
+- **What I Independently Verified:** I verified the MongoDB Atlas connection, checked whether application records were stored correctly, tested schema validations, and inspected database records.
+- **Final Implementation Outcome:** Integrated MongoDB Atlas with the Express backend using Mongoose and implemented a structured Application model with field validation and database operations.
 
 ### Activity 5: Debugging, Refactoring & Testing
-- **Development Task:** Writing Jest + Supertest integration tests and resolving edge cases.
-- **Prompt Given to Code0:** `[Pending: Paste actual prompt given in Code0]`
-- **Code0's Suggestions:** `[Pending: Summarize Code0's debugging/test suggestions]`
-- **What I Independently Verified:** `[Pending: Describe actual test runs and bug fixes]`
-- **Final Implementation Outcome:** `[Pending: Describe final test suite and fixes]`
 
----
+- **Development Task:** Identifying application bugs, improving code quality, and testing important application workflows.
+- **Prompt Given to Code0:**
+  "Review my InternTrack MERN application code and help identify potential bugs in the frontend, backend APIs, and MongoDB integration. Suggest improvements for error handling, input validation, API response handling, and test coverage. Explain the cause of each issue and how to fix it."
+- **Code0's Suggestions:** Code0 suggested improving error handling, validating API inputs, handling unsuccessful HTTP responses, checking database connection errors, and testing important CRUD workflows.
+- **What I Independently Verified:** I manually tested application workflows, checked backend responses, inspected browser console errors, verified database operations, and reran tests after fixing issues.
+- **Final Implementation Outcome:** Improved application reliability through debugging, validation, structured error handling, and testing of the major application workflows.
+
+
 
 ## 14. Future Enhancements
 
