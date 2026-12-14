@@ -366,7 +366,7 @@ Verified interactively on `http://localhost:5173` (backed by Express on `http://
 
 > **Note:** This section is structured to document actual interactions with the [Code0 VS Code extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0) performed during development. Replace the placeholders below with your actual Code0 prompts, suggestions, verifications, and outcomes.
 
-### Activity 1: Project Architecture Planning
+
 ### Activity 1: Project Architecture Planning
 
 - **Development Task:** Designing the MERN folder structure, API contract, and separation of concerns.
