@@ -242,7 +242,7 @@ Base URL: `http://localhost:5000/api`
 
 ### 1. Clone the repository
 ```bash
-git clone <https://github.com/Abhishek-gadavi/interntrack>
+git clone https://github.com/Abhishek-gadavi/interntrack.git
 cd interntrack
 ```
 
